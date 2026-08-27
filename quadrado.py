@@ -10,7 +10,7 @@ for i in range(linhas):
     if i == (linhas -1):
         for k in range(linhas-1):
             print("*", end="")
-        print("*")    
+        print("")    
         continue
         
     l = "*"
